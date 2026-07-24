@@ -12,6 +12,10 @@
       "location": "Paris",
       "arrivalDate": "2026-06-10",
       "departureDate": "2026-06-14",
+      "transportation": {
+        "mode": "flight",
+        "cost": 420.00
+      },
       "activities": [
         {
           "title": "the Eiffel Tower",
@@ -27,6 +31,10 @@
       "location": "Rome",
       "arrivalDate": "2026-06-15",
       "departureDate": "2026-06-19",
+      "transportation": {
+        "mode": "train",
+        "cost": 120.00
+      },
       "activities": [
         {
           "title": "Tour the Colosseum",
@@ -34,6 +42,25 @@
         },
         {
           "title": "Break into Vatican Vault2",
+          "time": "2:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Venice",
+      "arrivalDate": "2026-06-15",
+      "departureDate": "2026-06-19",
+      "transportation": {
+        "mode": "train",
+        "cost": 60.00
+      },
+      "activities": [
+        {
+          "title": "Gondola Ride",
+          "time": "9:00 AM"
+        },
+        {
+          "title": "St. Mark's Basilica",
           "time": "2:00 PM"
         }
       ]
