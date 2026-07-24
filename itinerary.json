@@ -1,0 +1,42 @@
+{
+  "tripName": "Europe 2026",
+  "traveler": {
+    "name": "Joey Dunn",
+    "contact": {
+      "email": "joeydunn@example.com",
+      "phone": "555-123-4567"
+    }
+  },
+  "destinations": [
+    {
+      "location": "Paris",
+      "arrivalDate": "2026-06-10",
+      "departureDate": "2026-06-14",
+      "activities": [
+        {
+          "title": "the Eiffel Tower",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Seine River Cruise",
+          "time": "6:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Rome",
+      "arrivalDate": "2026-06-15",
+      "departureDate": "2026-06-19",
+      "activities": [
+        {
+          "title": "Tour the Colosseum",
+          "time": "9:00 AM"
+        },
+        {
+          "title": "Break into Vatican Vault2",
+          "time": "2:00 PM"
+        }
+      ]
+    }
+  ]
+}
